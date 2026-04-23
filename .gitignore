@@ -1,0 +1,100 @@
+# .gitignore
+# Health Chatbot — Git Ignore Rules
+# =========================================
+
+# ── Environment Variables (CRITICAL - NEVER COMMIT) ──
+.env
+*.env
+!.env.example
+
+# ── Virtual Environment ──
+venv/
+env/
+ENV/
+.venv/
+*.virtualenv
+
+# ── Python Cache ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ── Distribution / Packaging ──
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ── PyInstaller ──
+*.manifest
+*.spec
+
+# ── Unit Test / Coverage ──
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ── Jupyter Notebook ──
+.ipynb_checkpoints
+
+# ── IPython ──
+profile_default/
+ipython_config.py
+
+# ── IDE / Editor Files ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Streamlit Cache ──
+.streamlit/
+
+# ── Logs ──
+*.log
+logs/
+*.log.*
+
+# ── Database Files (if any) ──
+*.db
+*.sqlite
+*.sqlite3
+
+# ── OS Files ──
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ── Temporary Files ──
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup

@@ -1,0 +1,19 @@
+# requirements.txt
+# Health Chatbot AI — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core Web Framework ──
+streamlit>=1.32.0
+
+# ── OpenAI Client ──
+openai>=1.14.0
+
+# ── HTTP Client (HuggingFace API calls) ──
+requests>=2.31.0
+
+# ── Environment Variable Management ──
+python-dotenv>=1.0.0
+
+# ── Standard Library Enhancements ──
+# (included with Python 3.8+, listed for clarity)
+# re, html, logging, datetime — no install needed
